@@ -6,6 +6,11 @@ SolarkraftPro is a high-performance landing page dedicated to premium balcony so
 
 ---
 
+## 💼 Client Project
+This platform was custom-developed specifically for a **German-based client** in the renewable energy sector, with a focus on localized compliance (DSGVO) and high-conversion UI/UX tailored for the DACH region.
+
+---
+
 ## 📸 Site Preview
 ![SolarkraftPro Site Preview](screenshot.png)
 
